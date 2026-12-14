@@ -31,6 +31,4 @@
   <img src="https://streak-stats.demolab.com?user=rusa1212&background=1a0f2e&border=5c1a2a&stroke=5c1a2a&ring=c44536&fire=f9ca24&currStreakLabel=f9ca24&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=bbbbbb&border_radius=10" width="600" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rusa1212&bg_color=1a0f2e&color=ffffff&title_color=f9ca24&line=c44536&point=f9ca24&area=true&area_color=c44536&hide_border=true&radius=10" width="100%" />
-</p>
+
