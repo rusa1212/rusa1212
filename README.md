@@ -20,7 +20,6 @@
 
 
 <!-- ──── GitHub Stats ──── -->
-<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=rusa1212&show_icons=true&rank_icon=github&bg_color=1a0f2e&title_color=f9ca24&icon_color=c44536&text_color=ffffff&border_color=5c1a2a&border_radius=10" />
